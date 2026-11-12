@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thumbs-war-official.pro/sitemap.xml
