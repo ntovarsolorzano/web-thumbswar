@@ -188,3 +188,8 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);background:#070b24}
   section{padding:80px 0}
 }
 @media(max-width:520px){.modes{grid-template-columns:1fr}.cta-row .btn{width:100%;justify-content:center}}
+
+.beta-steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:960px;margin:36px auto 0;padding:0;text-align:center}
+.beta-steps li{display:flex;flex-direction:column;gap:10px;align-items:center;padding:24px 18px;border:2px solid var(--line);border-radius:22px;background:rgba(255,255,255,.05)}
+.beta-steps b{font-size:1.1rem}.beta-steps span{color:var(--muted);font-size:.95rem;flex:1}
+@media(max-width:760px){.beta-steps{grid-template-columns:1fr}}
